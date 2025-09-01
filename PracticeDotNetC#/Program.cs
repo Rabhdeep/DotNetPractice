@@ -25,6 +25,7 @@ namespace PracticeDotNetC_
             //UseOfDistinct();
             //UseOfElementAt();\
             UseOfSQLite();
+            Console.ReadLine();
         }
         private static void UseOfAggregate()
         {
@@ -326,27 +327,33 @@ namespace PracticeDotNetC_
 
                 }
                 conn.Close();
-                Console.WriteLine("-------------------------------------------------------");
+                #endregion
+                #region Display
+                Console.WriteLine("--------------------------------------------------------------------------------------------------------------");
                 // Print column headers
                 foreach (DataColumn col in dt.Columns)
                 {
-                    Console.Write($"{col.ColumnName,-40}"); // Adjust padding as needed
+                    Console.Write("|");
+                    Console.Write($"{col.ColumnName,-14}"); // Adjust padding as needed
+                    
                 }
                 Console.WriteLine();
-                Console.WriteLine("-------------------------------------------------------");
+                Console.WriteLine("--------------------------------------------------------------------------------------------------------------");
 
                 // Print data rows
                 foreach (DataRow row in dt.Rows)
                 {
+                    
                     foreach (DataColumn col in dt.Columns)
                     {
-                        Console.Write($"{row[col.ColumnName],-40}"); // Adjust padding as needed
+                        Console.Write("|");
+                        Console.Write($"{row[col.ColumnName],-15}"); // Adjust padding as needed
                     }
                     Console.WriteLine();
                 }
-                Console.WriteLine("-------------------------------------------------------");
-
+                Console.WriteLine("--------------------------------------------------------------------------------------------------------------");
                 #endregion
+
             }
             catch (Exception ex)
             {
