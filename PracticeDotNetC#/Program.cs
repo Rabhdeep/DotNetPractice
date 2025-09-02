@@ -27,6 +27,8 @@ namespace PracticeDotNetC_
             UseOfSQLite();
             Console.ReadLine();
         }
+
+        #region LINQS
         private static void UseOfAggregate()
         {
             string[] fruits = { "apple", "mango", "orange", "passionfruit", "grape" };
@@ -269,6 +271,7 @@ namespace PracticeDotNetC_
             };
             Console.WriteLine(cats.ElementAt(new Random().Next(0,3)).Name);
         }
+        #endregion
         /// <summary>
         /// Use of SQLite in Console Application
         /// </summary>
@@ -276,29 +279,28 @@ namespace PracticeDotNetC_
         {
             try
             {
-                
-                var conn = new SQLiteConnection(@"Data Source=D:\DB BROWSER FILES\DemoDatabase.db");
+                var conn = new SQLiteConnection(@"Data Source=/Users/rabhdeepsingh/Repository/SQLiteDatabases/DemoDatabase.db");
                 SQLitePCL.raw.SetProvider(new SQLitePCL.SQLite3Provider_e_sqlite3());
                 #region NewConn
                 conn.Open();
                 DataTable dt = new DataTable("Employee");
-                dt.Columns.Add("EmployeeID", typeof(int));
-                dt.Columns.Add("EmployeeName", typeof(string));
+                dt.Columns.Add("ID", typeof(int));
+                dt.Columns.Add("Name", typeof(string));
                 dt.Columns.Add("Salary", typeof(decimal));
                 dt.Columns.Add("Department", typeof(string));
                 SQLiteCommand cmd = conn.CreateCommand();
                 cmd.CommandText = @"
                     BEGIN TRANSACTION;
                     UPDATE Employee SET Department='IT' WHERE Department='Tech';
-                    SELECT * FROM Employee;
+                    SELECT * FROM Employee ORDER BY ID;
                     ROLLBACK TRANSACTION;
                 ";
                 var reader = cmd.ExecuteReader();
                 while (reader.Read())
                 {
                     DataRow row = dt.NewRow();
-                    row["EmployeeID"] = reader[0];
-                    row["EmployeeName"] = reader[1];
+                    row["ID"] = reader[0];
+                    row["Name"] = reader[1];
                     row["Salary"] = reader[2];
                     row["Department"] = reader[3];
                     dt.Rows.Add(row);
@@ -312,14 +314,14 @@ namespace PracticeDotNetC_
                 conn.Open();
                 SQLiteCommand cmd1 = conn.CreateCommand();
                 cmd1.CommandText = @"
-                    SELECT * FROM Employee;
+                    SELECT * FROM Employee ORDER BY ID;
                 ";
                 var reader1 = cmd1.ExecuteReader();
                 while (reader1.Read())
                 {
                     DataRow row = dt.NewRow();
-                    row["EmployeeID"] = reader1[0];
-                    row["EmployeeName"] = reader1[1];
+                    row["ID"] = reader1[0];
+                    row["Name"] = reader1[1];
                     row["Salary"] = reader1[2];
                     row["Department"] = reader1[3];
                     dt.Rows.Add(row);

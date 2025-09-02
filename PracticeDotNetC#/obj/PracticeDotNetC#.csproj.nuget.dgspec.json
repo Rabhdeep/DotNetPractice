@@ -1,31 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\srabh\\source\\repos\\PracticeDotNetC#\\PracticeDotNetC#.csproj": {}
+    "/Users/rabhdeepsingh/Repository/Git/DotNetPractice/PracticeDotNetC#/PracticeDotNetC#.csproj": {}
   },
   "projects": {
-    "C:\\Users\\srabh\\source\\repos\\PracticeDotNetC#\\PracticeDotNetC#.csproj": {
+    "/Users/rabhdeepsingh/Repository/Git/DotNetPractice/PracticeDotNetC#/PracticeDotNetC#.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\srabh\\source\\repos\\PracticeDotNetC#\\PracticeDotNetC#.csproj",
+        "projectUniqueName": "/Users/rabhdeepsingh/Repository/Git/DotNetPractice/PracticeDotNetC#/PracticeDotNetC#.csproj",
         "projectName": "PracticeDotNetC#",
-        "projectPath": "C:\\Users\\srabh\\source\\repos\\PracticeDotNetC#\\PracticeDotNetC#.csproj",
-        "packagesPath": "C:\\Users\\srabh\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\srabh\\source\\repos\\PracticeDotNetC#\\obj\\",
+        "projectPath": "/Users/rabhdeepsingh/Repository/Git/DotNetPractice/PracticeDotNetC#/PracticeDotNetC#.csproj",
+        "packagesPath": "/Users/rabhdeepsingh/.nuget/packages/",
+        "outputPath": "/Users/rabhdeepsingh/Repository/Git/DotNetPractice/PracticeDotNetC#/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\srabh\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/rabhdeepsingh/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -75,7 +69,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/Users/rabhdeepsingh/.dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
